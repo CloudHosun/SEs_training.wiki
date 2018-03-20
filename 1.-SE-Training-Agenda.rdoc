@@ -122,14 +122,14 @@
 
 
 <Friday, March 16th>
-- Summary (Seung-kook)
-- Q&A (Seung-kook)
 
 - Basic computer architecture
 - Basic shell scripting
 - Pipes
 - File I/O redirection
 - Operating system basics
+- Summary (Seung-kook)
+- Q&A (Seung-kook)
 
 
 
