@@ -1,0 +1,17 @@
+
+1. Joyent Co-work environment
+   Joyent Email https://gmail.com
+   JIRA : https://jira.joyent.us
+   WIKI : https://wiki.joyent.us
+   Mattermost : https://chat.joyent.us (Client Download : https://about.mattermost.com/download/ )
+
+2. To make an coount or connect to JPC
+  https://my.joyent.com
+
+3. To make an coount or connect to SPC
+  https://my.samsungcloud.io  (me either yet)
+
+
+
+
+
